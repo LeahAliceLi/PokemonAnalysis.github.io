@@ -2,5 +2,11 @@ name: "Pokémon Analysis"
 output_dir: "."
 navbar:
   title: "Homekachu"
+  right:
+    - text: "About"
+      href: about.html
+    - icon: fa-github fa-lg
+      href: https://github.com/PineappleEater/P8105---Final-Project-Pokemon/
 output:
-  html_document
+  html_document:
+    theme: cosmo
