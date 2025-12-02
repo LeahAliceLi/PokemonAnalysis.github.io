@@ -1,0 +1,6 @@
+name: "Pokémon Analysis"
+output_dir: "."
+navbar:
+  title: "Homekachu"
+output:
+  html_document

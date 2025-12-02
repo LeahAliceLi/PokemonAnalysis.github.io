@@ -1,0 +1,16 @@
+---
+title: "About"
+---
+
+### About this site
+
+In this page, we will breifly introduce our group's final project - **"The Story and Mystery of Pokémon — A Comprehensive Data Science Exploration"**. Please feel free to look around, and if you have any questions regarding the data please contact Xuange and Ruipeng, if you have any questions regarding this website design please reach out to Leah and Yiwen~ :)
+
+### Motivation & Background
+
+**Dataset:** 1,025 Pokémon species across 9 generations (1996-2025)
+**Why Pokémon?**
+- Rich, structured dataset with quantitative and categorical features
+- Perfect case study for demonstrating complete data science workflow
+- Combines statistical rigor with creative exploration
+- Practical application for competitive play and team building
