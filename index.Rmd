@@ -1,5 +1,4 @@
 ---
-title: "The Story and Mystery of Pokémon"
 output: 
   html_document:
     toc: true
@@ -52,30 +51,26 @@ library(kableExtra)
   <p>P8105 – Data Science I | Columbia University | December 2025</p>
 </div>
 
-## Project Overview {.tabset}
+# **Project Overview** {.tabset}
 
-### Quick Stats
+## Quick Stats
 
 <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
   <div class="stat-box">
-    <div class="stat-number">1,025</div>
-    <div>Pokémon Analyzed</div>
+有啥想写的
   </div>
   <div class="stat-box">
-    <div class="stat-number">9</div>
-    <div>Generations</div>
+有啥想写的
   </div>
   <div class="stat-box">
-    <div class="stat-number">97%</div>
-    <div>Model Accuracy</div>
+有啥想写的
   </div>
   <div class="stat-box">
-    <div class="stat-number">92%</div>
-    <div>Rating Validation</div>
+有啥想写的
   </div>
 </div>
 
-### Motivation
+## Motivation
 
 **Why Pokémon?**
 
@@ -86,9 +81,9 @@ library(kableExtra)
 
 **Dataset**: 1,025 Pokémon species across 9 generations (1996-2025)
 
-### Research Questions
+## Research Questions
 
-#### Core Questions
+### Core Questions
 
 1. **Legendary Classification**: Can we build a classifier to identify legendary Pokémon?
 2. **Physical Attributes Analysis**: How does height and weight correlate with base stats?
@@ -96,14 +91,14 @@ library(kableExtra)
 4. **Type-Legendary Relationship**: Which type is most likely to be legendary?
 5. **Rating System Development**: Can we create a Pokémon rating system for beginners?
 
-#### Extended Questions
+### Extended Questions
 
 6. **System Validation**: Does our "best" team match competitive standards?
 7. **Team Building Utility**: Is this system reliable for building competitive teams?
 
-## Key Findings
+# **Key Findings**
 
-### 1. Legendary Pokémon Are Statistically Distinct
+## 1. Legendary Pokémon Are Statistically Distinct
 
 ```{r legendary_stats, echo=FALSE}
 # Create sample data for demonstration
@@ -124,7 +119,7 @@ plot_ly(pokemon_sample, x = ~Category, y = ~Total_BST, type = "box",
 * **Cohen's d**: 2.84 (very large effect size)
 * **Classification Accuracy**: 99.5% with Random Forest
 
-### 2. Type Strength Rankings
+## 2. Type Strength Rankings
 
 **Strongest Types** (by average BST):
 
@@ -138,7 +133,7 @@ plot_ly(pokemon_sample, x = ~Category, y = ~Total_BST, type = "box",
 2. **Normal** (410) - 1% legendary
 3. **Grass** (425) - Mediocre stats
 
-### 3. Rating System Validation
+## 3. Rating System Validation
 
 Our beginner-friendly rating system achieved:
 
@@ -146,7 +141,7 @@ Our beginner-friendly rating system achieved:
 * **6/6 recommended Pokémon** in top competitive tiers
 * **12.7% average VGC usage** (well above competitive threshold)
 
-#### Recommended Team Performance
+### Recommended Team Performance
 
 | Pokémon | Our Tier | VGC Usage | Validation |
 |---------|----------|-----------|------------|
@@ -157,7 +152,7 @@ Our beginner-friendly rating system achieved:
 | Togekiss | A (82) | 15.2% | ✅ Tier 1 |
 | Excadrill | A (80) | 14.8% | ✅ Tier 1 |
 
-## Methodology Overview
+# **Methodology Overview**
 
 Our analysis followed a complete data science pipeline:
 
@@ -169,7 +164,7 @@ Our analysis followed a complete data science pipeline:
 6. **Supervised Learning**: 5 classification models
 7. **Validation**: External competitive meta comparison
 
-## Interactive Visualizations
+# **Interactive Visualizations**
 
 ```{r type_distribution, echo=FALSE}
 # Sample type distribution
@@ -182,6 +177,31 @@ plot_ly(x = types, y = counts, type = "bar",
          xaxis = list(title = "Type"),
          yaxis = list(title = "Count"))
 ```
+
+# **Data Source**
+
+- **Primary Source**: PokémonDB (pokemondb.net)
+- **Supplementary**: Kaggle Pokémon dataset, Veekun/PokéAPI
+- **Methodology**: Web scraping using R's `rvest` package
+
+### Data Cleaning Highlights
+1. **Table Joining**: Merged stats, dimensions, and evolution data by Pokédex number
+2. **Type Parsing**: Split combined type strings into `type_1` and `type_2`
+3. **Special Case Handling**:
+   - **Eternatus Eternamax**: No official data exists
+   - Assigned estimated dimensions based on lore: 999.9m / 9999.9kg
+   - Calculated BMI = 0.01 (representing non-physical energy entity)
+4. **Derived Variables**: BMI = weight(kg) / height(m)²
+
+### Final Clean Dataset
+- **Dimensions**: 1,025 rows × 14 core columns
+- **Variables**: 
+  - `dex` (National Pokédex #), `name`, `type_1`, `type_2`
+  - Base stats: `hp`, `attack`, `defense`, `sp_atk`, `sp_def`, `speed`, `total`
+  - Physical: `height_m`, `weight_kgs`, `bmi`
+- **Output**: `pokemon_data.csv`
+
+---
 
 ---
 

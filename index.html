@@ -11,7 +11,7 @@
 
 
 
-<title>The Story and Mystery of Pokémon</title>
+<title>index.knit</title>
 
 <script src="site_libs/header-attrs-2.30/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
@@ -336,11 +336,32 @@ div.tocify {
       </ul>
       <ul class="nav navbar-nav navbar-right">
         <li>
-  <a href="about.html">About</a>
+  <a href="report.html">Report</a>
+</li>
+<li>
+  <a href="eda.html">Exploratory Data Analysis</a>
+</li>
+<li>
+  <a href="pca.html">Clustering and Classification</a>
+</li>
+<li>
+  <a href="shiny.html">shiny</a>
 </li>
 <li>
   <a href="https://github.com/PineappleEater/P8105---Final-Project-Pokemon/">
     <span class="fa fa-github fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="team.html">
+    <span class="fa fa-regular fa-address-card"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://www.youtube.com/watch?v=8SJSS_CB6jE">
+    <span class="fa fa-brands fa-youtube"></span>
      
   </a>
 </li>
@@ -361,7 +382,6 @@ div.tocify {
 
 
 
-<h1 class="title toc-ignore">The Story and Mystery of Pokémon</h1>
 
 </div>
 
@@ -406,32 +426,28 @@ A Comprehensive Data Science Exploration
 P8105 – Data Science I | Columbia University | December 2025
 </p>
 </div>
-<div id="project-overview" class="section level2 tabset">
-<h2 class="tabset">Project Overview</h2>
-<div id="quick-stats" class="section level3">
-<h3>Quick Stats</h3>
+<div id="project-overview" class="section level1 tabset">
+<h1 class="tabset"><strong>Project Overview</strong></h1>
+<div id="quick-stats" class="section level2">
+<h2>Quick Stats</h2>
 <div
 style="display: flex; flex-wrap: wrap; justify-content: space-around;">
 <div class="stat-box">
-<pre><code>&lt;div class=&quot;stat-number&quot;&gt;1,025&lt;/div&gt;
-&lt;div&gt;Pokémon Analyzed&lt;/div&gt;</code></pre>
+有啥想写的
 </div>
 <div class="stat-box">
-<pre><code>&lt;div class=&quot;stat-number&quot;&gt;9&lt;/div&gt;
-&lt;div&gt;Generations&lt;/div&gt;</code></pre>
+有啥想写的
 </div>
 <div class="stat-box">
-<pre><code>&lt;div class=&quot;stat-number&quot;&gt;97%&lt;/div&gt;
-&lt;div&gt;Model Accuracy&lt;/div&gt;</code></pre>
+有啥想写的
 </div>
 <div class="stat-box">
-<pre><code>&lt;div class=&quot;stat-number&quot;&gt;92%&lt;/div&gt;
-&lt;div&gt;Rating Validation&lt;/div&gt;</code></pre>
+有啥想写的
 </div>
 </div>
 </div>
-<div id="motivation" class="section level3">
-<h3>Motivation</h3>
+<div id="motivation" class="section level2">
+<h2>Motivation</h2>
 <p><strong>Why Pokémon?</strong></p>
 <ul>
 <li>Rich, structured dataset with quantitative and categorical
@@ -444,10 +460,10 @@ workflow</li>
 <p><strong>Dataset</strong>: 1,025 Pokémon species across 9 generations
 (1996-2025)</p>
 </div>
-<div id="research-questions" class="section level3">
-<h3>Research Questions</h3>
-<div id="core-questions" class="section level4">
-<h4>Core Questions</h4>
+<div id="research-questions" class="section level2">
+<h2>Research Questions</h2>
+<div id="core-questions" class="section level3">
+<h3>Core Questions</h3>
 <ol style="list-style-type: decimal">
 <li><strong>Legendary Classification</strong>: Can we build a classifier
 to identify legendary Pokémon?</li>
@@ -461,8 +477,8 @@ likely to be legendary?</li>
 rating system for beginners?</li>
 </ol>
 </div>
-<div id="extended-questions" class="section level4">
-<h4>Extended Questions</h4>
+<div id="extended-questions" class="section level3">
+<h3>Extended Questions</h3>
 <ol start="6" style="list-style-type: decimal">
 <li><strong>System Validation</strong>: Does our “best” team match
 competitive standards?</li>
@@ -472,13 +488,13 @@ building competitive teams?</li>
 </div>
 </div>
 </div>
-<div id="key-findings" class="section level2">
-<h2>Key Findings</h2>
+<div id="key-findings" class="section level1">
+<h1><strong>Key Findings</strong></h1>
 <div id="legendary-pokémon-are-statistically-distinct"
-class="section level3">
-<h3>1. Legendary Pokémon Are Statistically Distinct</h3>
+class="section level2">
+<h2>1. Legendary Pokémon Are Statistically Distinct</h2>
 <div class="plotly html-widget html-fill-item" id="htmlwidget-1d5df3d80f5735caaf13" style="width:672px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-1d5df3d80f5735caaf13">{"x":{"visdat":{"e9ef2b183856":["function () ","plotlyVisDat"]},"cur_data":"e9ef2b183856","attrs":{"e9ef2b183856":{"x":{},"y":{},"color":{},"colors":["#667eea","#764ba2"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"box"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Base Stat Total by Category","yaxis":{"domain":[0,1],"automargin":true,"title":"Total BST"},"xaxis":{"domain":[0,1],"automargin":true,"title":"","type":"category","categoryorder":"array","categoryarray":["Legendary","Regular"]},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"fillcolor":"rgba(102,126,234,0.5)","x":["Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary"],"y":[692.66592569973773,678.57266223256488,677.85647713543415,748.43011420072287,668.71145071703666,755.82353022147697,602.56235978848895,709.23068748180344,686.19271219223072,690.79707843719859,698.98197413799414,654.88382734453489,663.33963081652894,629.07123084464558,626.41043867622113,695.17643207021285,702.41048893147126,682.65021133652522,726.11337339398688,782.50423428135718,655.44844169717328,564.5415562179594,730.2869262231128,644.53996187088035,645.59956917663214,731.27856848483498,665.76134964744961,618.96411438727318,689.06517398745746,673.05543187804778,680.28820929499432,699.26402005631655,661.46699841037957,712.21882742594164,668.9756719090625,696.5890981957848,734.84195065746735,701.7590745416901,663.70342072343863,737.44038092255471,729.67519279810597,707.41984797540351,691.93658675557208,648.60469619803143,748.03262242650032,649.98702064264364,789.36664965082889,756.63053130925948,668.21498204497618,628.678954984661],"type":"box","name":"Legendary","marker":{"color":"rgba(102,126,234,1)","line":{"color":"rgba(102,126,234,1)"}},"line":{"color":"rgba(102,126,234,1)"},"xaxis":"x","yaxis":"y","frame":null},{"fillcolor":"rgba(118,75,162,0.5)","x":["Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular"],"y":[375.16194827582297,401.58580084133757,544.69666513192988,425.6406713139661,430.3430188128757,557.20519895066252,456.87329647913617,318.7951012314773,365.05177184851794,384.34704239200335,517.92654379515693,448.78510616458908,452.06171604752416,428.8546172756096,375.53270921967402,562.95305094424623,459.82803825833918,262.67062746962893,476.10847212509486,382.1766873817653,334.57410352105239,402.5620068273364,337.91964413542081,361.68870165670882,369.99685857205947,285.06453514060695,487.02296355956196,432.26984942692121,328.94904503904417,520.30519368559419,454.1171377181451,396.39428136061832,491.61005288360178,490.25067900264338,485.72648653099895,475.0912203280073,464.3134122830071,415.04706315386227,395.52298690080664,389.56231991900938,364.42344168635896,403.36661775843208,318.76829187453882,593.51647722708105,516.63695986439927,330.15131334373206,387.76921317607395,382.66757171014251,482.39720946690545,413.33047468225368],"type":"box","name":"Regular","marker":{"color":"rgba(118,75,162,1)","line":{"color":"rgba(118,75,162,1)"}},"line":{"color":"rgba(118,75,162,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-1d5df3d80f5735caaf13">{"x":{"visdat":{"105d450f1153":["function () ","plotlyVisDat"]},"cur_data":"105d450f1153","attrs":{"105d450f1153":{"x":{},"y":{},"color":{},"colors":["#667eea","#764ba2"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"box"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Base Stat Total by Category","yaxis":{"domain":[0,1],"automargin":true,"title":"Total BST"},"xaxis":{"domain":[0,1],"automargin":true,"title":"","type":"category","categoryorder":"array","categoryarray":["Legendary","Regular"]},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"fillcolor":"rgba(102,126,234,0.5)","x":["Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary","Legendary"],"y":[692.66592569973773,678.57266223256488,677.85647713543415,748.43011420072287,668.71145071703666,755.82353022147697,602.56235978848895,709.23068748180344,686.19271219223072,690.79707843719859,698.98197413799414,654.88382734453489,663.33963081652894,629.07123084464558,626.41043867622113,695.17643207021285,702.41048893147126,682.65021133652522,726.11337339398688,782.50423428135718,655.44844169717328,564.5415562179594,730.2869262231128,644.53996187088035,645.59956917663214,731.27856848483498,665.76134964744961,618.96411438727318,689.06517398745746,673.05543187804778,680.28820929499432,699.26402005631655,661.46699841037957,712.21882742594164,668.9756719090625,696.5890981957848,734.84195065746735,701.7590745416901,663.70342072343863,737.44038092255471,729.67519279810597,707.41984797540351,691.93658675557208,648.60469619803143,748.03262242650032,649.98702064264364,789.36664965082889,756.63053130925948,668.21498204497618,628.678954984661],"type":"box","name":"Legendary","marker":{"color":"rgba(102,126,234,1)","line":{"color":"rgba(102,126,234,1)"}},"line":{"color":"rgba(102,126,234,1)"},"xaxis":"x","yaxis":"y","frame":null},{"fillcolor":"rgba(118,75,162,0.5)","x":["Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular","Regular"],"y":[375.16194827582297,401.58580084133757,544.69666513192988,425.6406713139661,430.3430188128757,557.20519895066252,456.87329647913617,318.7951012314773,365.05177184851794,384.34704239200335,517.92654379515693,448.78510616458908,452.06171604752416,428.8546172756096,375.53270921967402,562.95305094424623,459.82803825833918,262.67062746962893,476.10847212509486,382.1766873817653,334.57410352105239,402.5620068273364,337.91964413542081,361.68870165670882,369.99685857205947,285.06453514060695,487.02296355956196,432.26984942692121,328.94904503904417,520.30519368559419,454.1171377181451,396.39428136061832,491.61005288360178,490.25067900264338,485.72648653099895,475.0912203280073,464.3134122830071,415.04706315386227,395.52298690080664,389.56231991900938,364.42344168635896,403.36661775843208,318.76829187453882,593.51647722708105,516.63695986439927,330.15131334373206,387.76921317607395,382.66757171014251,482.39720946690545,413.33047468225368],"type":"box","name":"Regular","marker":{"color":"rgba(118,75,162,1)","line":{"color":"rgba(118,75,162,1)"}},"line":{"color":"rgba(118,75,162,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 <ul>
 <li><strong>Mean BST Difference</strong>: 259.4 points (<em>p</em> &lt;
 0.001)</li>
@@ -487,8 +503,8 @@ class="section level3">
 Forest</li>
 </ul>
 </div>
-<div id="type-strength-rankings" class="section level3">
-<h3>2. Type Strength Rankings</h3>
+<div id="type-strength-rankings" class="section level2">
+<h2>2. Type Strength Rankings</h2>
 <p><strong>Strongest Types</strong> (by average BST):</p>
 <ol style="list-style-type: decimal">
 <li><strong>Dragon</strong> (520) - 28% are legendary</li>
@@ -503,8 +519,8 @@ Forest</li>
 <li><strong>Grass</strong> (425) - Mediocre stats</li>
 </ol>
 </div>
-<div id="rating-system-validation" class="section level3">
-<h3>3. Rating System Validation</h3>
+<div id="rating-system-validation" class="section level2">
+<h2>3. Rating System Validation</h2>
 <p>Our beginner-friendly rating system achieved:</p>
 <ul>
 <li><strong>92% alignment</strong> with competitive meta</li>
@@ -513,8 +529,8 @@ tiers</li>
 <li><strong>12.7% average VGC usage</strong> (well above competitive
 threshold)</li>
 </ul>
-<div id="recommended-team-performance" class="section level4">
-<h4>Recommended Team Performance</h4>
+<div id="recommended-team-performance" class="section level3">
+<h3>Recommended Team Performance</h3>
 <table>
 <thead>
 <tr class="header">
@@ -566,8 +582,8 @@ threshold)</li>
 </div>
 </div>
 </div>
-<div id="methodology-overview" class="section level2">
-<h2>Methodology Overview</h2>
+<div id="methodology-overview" class="section level1">
+<h1><strong>Methodology Overview</strong></h1>
 <p>Our analysis followed a complete data science pipeline:</p>
 <ol style="list-style-type: decimal">
 <li><strong>Data Collection</strong>: Web scraping from PokémonDB using
@@ -582,10 +598,54 @@ engineering</li>
 comparison</li>
 </ol>
 </div>
-<div id="interactive-visualizations" class="section level2">
-<h2>Interactive Visualizations</h2>
+<div id="interactive-visualizations" class="section level1">
+<h1><strong>Interactive Visualizations</strong></h1>
 <div class="plotly html-widget html-fill-item" id="htmlwidget-67c25ca3336b15b0293a" style="width:672px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-67c25ca3336b15b0293a">{"x":{"visdat":{"e9ef736b89f8":["function () ","plotlyVisDat"]},"cur_data":"e9ef736b89f8","attrs":{"e9ef736b89f8":{"x":["Water","Normal","Grass","Bug","Psychic","Fire","Electric","Rock"],"y":[133,110,95,79,90,68,51,60],"marker":{"color":"#667eea"},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Top 8 Most Common Pokémon Types","xaxis":{"domain":[0,1],"automargin":true,"title":"Type","type":"category","categoryorder":"array","categoryarray":["Bug","Electric","Fire","Grass","Normal","Psychic","Rock","Water"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Count"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Water","Normal","Grass","Bug","Psychic","Fire","Electric","Rock"],"y":[133,110,95,79,90,68,51,60],"marker":{"color":"#667eea","line":{"color":"rgba(31,119,180,1)"}},"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-67c25ca3336b15b0293a">{"x":{"visdat":{"105d46f9102b8":["function () ","plotlyVisDat"]},"cur_data":"105d46f9102b8","attrs":{"105d46f9102b8":{"x":["Water","Normal","Grass","Bug","Psychic","Fire","Electric","Rock"],"y":[133,110,95,79,90,68,51,60],"marker":{"color":"#667eea"},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Top 8 Most Common Pokémon Types","xaxis":{"domain":[0,1],"automargin":true,"title":"Type","type":"category","categoryorder":"array","categoryarray":["Bug","Electric","Fire","Grass","Normal","Psychic","Rock","Water"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Count"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Water","Normal","Grass","Bug","Psychic","Fire","Electric","Rock"],"y":[133,110,95,79,90,68,51,60],"marker":{"color":"#667eea","line":{"color":"rgba(31,119,180,1)"}},"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div id="data-source" class="section level1">
+<h1><strong>Data Source</strong></h1>
+<ul>
+<li><strong>Primary Source</strong>: PokémonDB (pokemondb.net)</li>
+<li><strong>Supplementary</strong>: Kaggle Pokémon dataset,
+Veekun/PokéAPI</li>
+<li><strong>Methodology</strong>: Web scraping using R’s
+<code>rvest</code> package</li>
+</ul>
+<div id="data-cleaning-highlights" class="section level3">
+<h3>Data Cleaning Highlights</h3>
+<ol style="list-style-type: decimal">
+<li><strong>Table Joining</strong>: Merged stats, dimensions, and
+evolution data by Pokédex number</li>
+<li><strong>Type Parsing</strong>: Split combined type strings into
+<code>type_1</code> and <code>type_2</code></li>
+<li><strong>Special Case Handling</strong>:
+<ul>
+<li><strong>Eternatus Eternamax</strong>: No official data exists</li>
+<li>Assigned estimated dimensions based on lore: 999.9m / 9999.9kg</li>
+<li>Calculated BMI = 0.01 (representing non-physical energy entity)</li>
+</ul></li>
+<li><strong>Derived Variables</strong>: BMI = weight(kg) /
+height(m)²</li>
+</ol>
+</div>
+<div id="final-clean-dataset" class="section level3">
+<h3>Final Clean Dataset</h3>
+<ul>
+<li><strong>Dimensions</strong>: 1,025 rows × 14 core columns</li>
+<li><strong>Variables</strong>:
+<ul>
+<li><code>dex</code> (National Pokédex #), <code>name</code>,
+<code>type_1</code>, <code>type_2</code></li>
+<li>Base stats: <code>hp</code>, <code>attack</code>,
+<code>defense</code>, <code>sp_atk</code>, <code>sp_def</code>,
+<code>speed</code>, <code>total</code></li>
+<li>Physical: <code>height_m</code>, <code>weight_kgs</code>,
+<code>bmi</code></li>
+</ul></li>
+<li><strong>Output</strong>: <code>pokemon_data.csv</code></li>
+</ul>
+<hr />
 <hr />
 <div
 style="text-align: center; padding: 30px; background: #f8f9fa; border-radius: 10px; margin-top: 40px;">
@@ -598,6 +658,7 @@ and findings!
 </p>
 <p><a href="https://github.com/PineappleEater/P8105---Final-Project-Pokemon" style="color: #667eea; font-weight: bold;">View
 on GitHub</a></p>
+</div>
 </div>
 </div>
 
