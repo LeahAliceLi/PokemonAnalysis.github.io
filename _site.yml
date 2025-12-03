@@ -14,7 +14,7 @@ navbar:
     - icon: fa-github fa-lg
       href: https://github.com/PineappleEater/P8105---Final-Project-Pokemon/
     - icon: fa-regular fa-address-card
-      href: team.html
+      href: Team.html
     - icon: fa-brands fa-youtube
       href: https://www.youtube.com/watch?v=8SJSS_CB6jE
 output:
